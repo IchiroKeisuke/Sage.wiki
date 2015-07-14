@@ -6,10 +6,10 @@ In order to maintain a basic standard for the project, all pull requests must ad
 
 Follow these simple rules and you will be fine!
 
-**Rule 1:** use tabs for indention.
-**Rule 2:** limit line length to less than 100 characters. (if possible)
-**Rule 3** use descriptive naming, add comments when necessary.
-**Rule 4:** remember to increment the version number with each fix or addition.
+1. **Rule 1:** use tabs for indention.
+2. **Rule 2:** limit line length to less than 100 characters. (if possible)
+3. **Rule 3** use descriptive naming, add comments when necessary.
+4. **Rule 4:** remember to increment the version number with each fix or addition.
 The version system follows a simple format.
 Do not increment the first number (unless you are a maintainer)
 increment the second number if you have added a feature
