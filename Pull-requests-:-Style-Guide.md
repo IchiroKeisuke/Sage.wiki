@@ -18,6 +18,6 @@ increment the third number if you have added a bug fix
 
 That's it!
 
-You may choose slashes or indention for defining new classes or functions. Just do not change the style of old ones.
+You may choose slashes or indention for defining new classes or functions. Just do not change the style of pre-existing ones.
 
 White space is up to you - but do not use excessive amounts of it.
