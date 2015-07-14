@@ -1,0 +1,16 @@
+Hello, prospective contributor.
+
+Thank you for your interest in contributing to the project.
+
+In order to maintain a basic standard for the project, all pull requests must adhere to these rules.
+
+Follow these simple rules and you will be fine!
+
+**Rule 1:** use tabs for indention.
+**Rule 2:** limit line length to less than 100 characters. (if possible)
+**Rule 3** use descriptive naming, add comments when necessary.
+**Rule 4:** remember to increment the version number with each fix or addition.
+The version system follows a simple format.
+Do not increment the first number (unless you are a maintainer)
+increment the second number if you have added a feature
+increment the third number if you have added a bug fix
